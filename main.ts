@@ -14,6 +14,10 @@
 // sell orders cap slippage at 3,000 bps, and a
 // winner-aware non-dip pyramid gate opens only past a
 // 2.2x best mark near the peak with strong flow.
+// Pyramid gate, exactly as audited in AUDIT.md:
+// bestMark >= 2.2x cost, price within 10% of peak,
+// flow decay >= 4 SOL, price at most 2.2x avg cost,
+// step 35% of the gap per slot in consecutive slots.
 // Local sim only, not board evidence: dev 8-key mean
 // +90.01 SOL (worst key +88.82, official key +89.23)
 // on 2,257 fills over 107 mints, against e8's +87.43 /
